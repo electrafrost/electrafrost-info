@@ -3,7 +3,7 @@
     "name": "Electra Frost",
     "tagline": "The open, machine-readable intellectual provenance of Electra Frost",
     "description": "A specialist public accountant who has been reinventing professional practice at the digital frontier for 25 years - before it was called that. This is her aggregated, sovereign and discoverable record of ideas, contributions and predictions: how the thinking developed, where it came from, and where it is going.",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "updated": "2026-12-09",
     "llms": "/llms.txt"
   },
@@ -108,6 +108,82 @@
     }
   ],
   "nodes": [
+    {
+      "id": "gcpa-award-wcoa-2026",
+      "era": "tax-profession",
+      "date": "2026-11-19",
+      "type": "credential",
+      "title": "Awarded the Global Certificate of Public Accounting (GCPA)",
+      "subtitle": "Conferred by Philomena Leung at the IFAC World Congress of Accountants, Seoul",
+      "body": "Awarded the new Global Certificate of Public Accounting (GCPA) by its developer, Professor Philomena Leung, at the IFAC World Congress of Accountants in Seoul, dated 19 November 2026. Completed the Strategic Leadership modules, which combined with experience and recognised prior learning (RPL) into a full GCPA. The GCPA is a modular framework of professional, technical and business microcredentials, open to people from disciplines beyond accounting, and more flexible and transdisciplinary than the traditional degree and post-graduate pathway. Attended WCOA 2026 representing the IPA's Malaysia Divisional Advisory Committee, where she is Deputy President supporting President Noraizwa Shariff, among leaders from over 100 countries' professional accounting organisations.",
+      "tags": [
+        "GCPA",
+        "credential",
+        "IFAC",
+        "WCOA",
+        "IPA",
+        "RPL",
+        "accounting-technologist"
+      ],
+      "links": []
+    },
+    {
+      "id": "carf-tax-transparency-privacy-2026",
+      "era": "tax-profession",
+      "date": "2026-11-11",
+      "type": "position",
+      "title": "Tax transparency should not come at the expense of personal security",
+      "subtitle": "On CARF, data minimisation and self-custody",
+      "body": "Questioned whether CARF's expansion of the collection and international exchange of financial information creates security risks disproportionate to its regulatory benefits, given the scale of scams and data breaches and the limited ability of governments, institutions and reporting entities to protect the sensitive information they collect and share. Taking greater control of one's finances and identity through offline security and on-chain self-custody is not about avoiding compliance; people can meet their legal obligations without being unnecessarily exposed to identity theft, fraud, home invasions and physical coercion. Prompted by Robert Turrall's objection to Switzerland using the AHV/AVS social security number as the tax identifier demanded by crypto platforms under CARF and CRS.",
+      "tags": [
+        "CARF",
+        "CRS",
+        "privacy",
+        "data-minimisation",
+        "self-custody",
+        "tax-transparency",
+        "security"
+      ],
+      "links": []
+    },
+    {
+      "id": "adm-public-interest-oversight-2026",
+      "era": "ai-governance",
+      "date": "2026-11-06",
+      "type": "position",
+      "title": "Accountants as independent oversight for government automated decision-making",
+      "subtitle": "On the 'Computer Says No' report and the next robodebt",
+      "body": "Responding to The Centre for Public Integrity's 'Computer Says No' report on government automated decision-making, argued that the independent oversight body it recommends should be made up of public accountants who are independent of government and bound by the profession's public-interest obligations through IFAC member bodies, backed by a proof-of-control standard that makes authorisations traceable to the public servants responsible. Public accountants are already downstream of these failures, dealing with Director Penalty Notices and superannuation guarantee demands issued in error and disproportionately punitive ATO enforcement; the argument is to put them upstream, with a defined and remunerated role in preventing harm, before the same failure scales through AI across the tax-transfer system and a future UBI context. First raised as an AI-Robodebt warning in her BlueDot Impact AGI Strategy action plan in March 2026.",
+      "tags": [
+        "robodebt",
+        "ADM",
+        "AI-governance",
+        "public-interest",
+        "proof-of-control",
+        "ATO",
+        "IFAC"
+      ],
+      "links": []
+    },
+    {
+      "id": "government-blockchain-accountability-2026",
+      "era": "network-state",
+      "date": "2026-11-04",
+      "type": "position",
+      "title": "When governments adopt blockchain, who provides independent verification?",
+      "subtitle": "The Zetrix controversy and the accountant's role",
+      "body": "On the investigation into alleged unremitted government revenue collections involving Zetrix AI and MyEG in Malaysia, framed a broader question for accountability professionals: when governments adopt blockchain, are they decentralising to reduce the burden of public trust, or digitising centralised systems that demand even more of it? Blockchain's core contribution is reducing reliance on trusted intermediaries through independent verification and distributed control; where that infrastructure is held by a few institutions or commercial operators, little of that potential is realised. Argued that a government-independent accounting profession with a public-interest mandate, not Big 4 consultants, should help design financial systems whose transactions, assets and obligations can be independently verified. Written en route to the IPA Malaysia MAC meeting following the inaugural IPA Technology Working Group meeting.",
+      "tags": [
+        "blockchain",
+        "governance",
+        "Zetrix",
+        "public-interest",
+        "decentralisation",
+        "IPA",
+        "verification"
+      ],
+      "links": []
+    },
     {
       "id": "leave-australia-launch-2026",
       "era": "agentic-economy",
