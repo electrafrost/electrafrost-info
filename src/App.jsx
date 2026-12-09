@@ -931,6 +931,12 @@ function PostsTab({ searchQuery }) {
     });
     return counts;
   }, [posts]);
+
+  const yearRange = useMemo(() => {
+    const ys = posts.map(p => p.date && p.date.slice(0, 4)).filter(Boolean).sort();
+    if (!ys.length) return "";
+    return ys[0] === ys[ys.length - 1] ? ys[0] : `${ys[0]}–${ys[ys.length - 1]}`;
+  }, [posts]);
   
   if (loading) {
     return (
@@ -943,7 +949,7 @@ function PostsTab({ searchQuery }) {
   return (
     <div className="posts-tab">
       <div className="posts-intro">
-        <p>A comprehensive archive of 657 posts spanning 8 years (2018–2026) across LinkedIn, Facebook groups, and Substack. This cleaned corpus contains only Electra's original content and provides the source material underlying the intellectual provenance graph.</p>
+        <p>A comprehensive archive of {posts.length} posts spanning {yearRange} across LinkedIn, Facebook groups, and Substack. This cleaned corpus contains only Electra's original content and provides the source material underlying the intellectual provenance graph.</p>
       </div>
       
       {searchQuery && (
@@ -985,7 +991,7 @@ function PostsTab({ searchQuery }) {
                 <span className="posts-period-count">({grouped[period].length})</span>
               </h3>
               <div className="posts-list">
-                {grouped[period].map((post, idx) => (
+                {grouped[period].slice().sort((a, b) => (b.date || "").localeCompare(a.date || "")).map((post, idx) => (
                   <article key={idx} className="post-card">
                     <div className="post-header">
                       <div className="post-source">{post.source}{post.group ? ` (${post.group})` : ""}</div>
