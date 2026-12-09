@@ -1,0 +1,32 @@
+name: Re-embed corpus
+
+# Re-embeds the corpus into Cloudflare Vectorize whenever the content files
+# change on main, so the ASK bot stays in sync without running anything locally.
+# Can also be run by hand from the Actions tab (workflow_dispatch).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/data.json"
+      - "public/posts.json"
+      - "chat/embed-corpus.mjs"
+  workflow_dispatch: {}
+
+jobs:
+  embed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Re-embed corpus into Vectorize
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: node chat/embed-corpus.mjs
