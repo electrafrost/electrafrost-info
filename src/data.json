@@ -3,8 +3,8 @@
     "name": "Electra Frost",
     "tagline": "The open, machine-readable intellectual provenance of Electra Frost",
     "description": "A specialist public accountant who has been reinventing professional practice at the digital frontier for 25 years - before it was called that. This is her aggregated, sovereign and discoverable record of ideas, contributions and predictions: how the thinking developed, where it came from, and where it is going.",
-    "version": "0.3.0",
-    "updated": "2026-10-22",
+    "version": "0.4.0",
+    "updated": "2026-12-09",
     "llms": "/llms.txt"
   },
   "eras": [
@@ -2064,6 +2064,13 @@
       "verified": true
     },
     {
+      "date": "2026-01-02",
+      "provider": "Network School",
+      "event": "The AI Workforce Transformation",
+      "hours": 1,
+      "verified": false
+    },
+    {
       "date": "2026-01-15",
       "provider": "BlueDot Impact",
       "event": "AI Safety: AGI Strategy (selective intake)",
@@ -2078,6 +2085,27 @@
       "verified": true
     },
     {
+      "date": "2026-01-21",
+      "provider": "IPA Malaysia MAC",
+      "event": "MMAC Meet & Dialogue, Kuala Lumpur",
+      "hours": 2,
+      "verified": false
+    },
+    {
+      "date": "2026-02-04",
+      "provider": "IPA Malaysia MAC",
+      "event": "IPA MMAC Meeting, Kuala Lumpur",
+      "hours": 2,
+      "verified": false
+    },
+    {
+      "date": "2026-02-05",
+      "provider": "Online webinar",
+      "event": "Navigating TPB compliance: what's coming in 2026",
+      "hours": 1,
+      "verified": false
+    },
+    {
       "date": "2026-02-10",
       "provider": "BlueDot Impact",
       "event": "AI Safety: Frontier AI Governance (first cohort, selective intake)",
@@ -2085,11 +2113,25 @@
       "verified": true
     },
     {
+      "date": "2026-02-13",
+      "provider": "IPA Malaysia",
+      "event": "IPA Malaysia CPD event - LinkedIn for Accountants",
+      "hours": 1,
+      "verified": false
+    },
+    {
       "date": "2026-02-16",
       "provider": "Electra Frost & Network School",
       "event": "AI Safety & AGI Strategy",
       "hours": 2,
       "verified": true
+    },
+    {
+      "date": "2026-02-20",
+      "provider": "Online webinar",
+      "event": "AI in Law Firms: Essential Insights for 2026",
+      "hours": 1,
+      "verified": false
     },
     {
       "date": "2026-02-24",
@@ -2106,11 +2148,60 @@
       "verified": true
     },
     {
+      "date": "2026-02-25",
+      "provider": "Online webinar",
+      "event": "Accounting for Crypto Staking Revenue",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-02-27",
+      "provider": "Online webinar",
+      "event": "AI 2026: What You Need to Know for Accountants",
+      "hours": 1,
+      "verified": false
+    },
+    {
       "date": "2026-03-04",
       "provider": "IPA Group",
       "event": "Malaysia IPA Members Meet and Dialogue",
       "hours": 2,
       "verified": true
+    },
+    {
+      "date": "2026-03-05",
+      "provider": "IPA",
+      "event": "IPA Strategic Leadership GCPA Workshops, Melbourne",
+      "hours": 12,
+      "verified": false
+    },
+    {
+      "date": "2026-03-10",
+      "provider": "Intuit QuickBooks",
+      "event": "QuickFest Accounting Conference 2026 (LodgeiT session)",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-03-11",
+      "provider": "WA AI HUB",
+      "event": "AI Liability, Accountability and Governance in Practice (Lunch & Learn)",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-03-23",
+      "provider": "University of Western Australia",
+      "event": "Black Swan Summit Australia 2026",
+      "hours": 12,
+      "verified": false
+    },
+    {
+      "date": "2026-03-24",
+      "provider": "Online webinar",
+      "event": "Build a Working Accounting Software Tool with AI",
+      "hours": 2,
+      "verified": false
     },
     {
       "date": "2026-03-26",
@@ -2125,6 +2216,13 @@
       "event": "IPA WA Conference - Fremantle (Day 2)",
       "hours": 3,
       "verified": true
+    },
+    {
+      "date": "2026-03-27",
+      "provider": "Seminar, Sydney",
+      "event": "The Accountant's Crypto Intensive: Risk, Revenue, and Regulation",
+      "hours": 2,
+      "verified": false
     },
     {
       "date": "2026-03-29",
@@ -2155,6 +2253,34 @@
       "verified": true
     },
     {
+      "date": "2026-04-30",
+      "provider": "Online webinar",
+      "event": "Stand Your Ground: Managing disputes against a more assertive ATO",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-04-30",
+      "provider": "Online webinar",
+      "event": "OECD insights on Global Minimum Tax: From policy to first filings",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-05-20",
+      "provider": "Online webinar",
+      "event": "AML/CTF Post Workshop Webinar",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-05-28",
+      "provider": "IPA",
+      "event": "IPA Global / Malaysia GCPA meeting (Philomena Leung, Noraizwa Shariff)",
+      "hours": 0.5,
+      "verified": false
+    },
+    {
       "date": "2026-06-02",
       "provider": "The Firm",
       "event": "AI in Practice Summit (presenter) — Accountants at the Frontier: AI, Trust and the New Role of the Profession",
@@ -2162,10 +2288,52 @@
       "verified": false
     },
     {
+      "date": "2026-06-09",
+      "provider": "MIA / IPA",
+      "event": "MIA International Conference, Kuala Lumpur",
+      "hours": 12,
+      "verified": false
+    },
+    {
+      "date": "2026-06-11",
+      "provider": "IPA Malaysia MAC",
+      "event": "Malaysia IPA MAC Meeting",
+      "hours": 2,
+      "verified": false
+    },
+    {
+      "date": "2026-06-24",
+      "provider": "The Tax Institute",
+      "event": "International Tax Masterclass (Pillar Two, related-party financing)",
+      "hours": 4,
+      "verified": false
+    },
+    {
+      "date": "2026-07-16",
+      "provider": "IPA Malaysia MAC",
+      "event": "MMAC Meet (Rhona Chen Malaysia visit)",
+      "hours": 0.5,
+      "verified": false
+    },
+    {
       "date": "2026-07-17",
       "provider": "IPA Malaysia MAC / TAR UMT",
       "event": "ASEAN Accounting Educators Summit, Kuala Lumpur (keynote presenter)",
       "hours": 2,
+      "verified": false
+    },
+    {
+      "date": "2026-07-23",
+      "provider": "The Tax Institute",
+      "event": "WA Tax Retreat, Busselton",
+      "hours": 8,
+      "verified": false
+    },
+    {
+      "date": "2026-08-26",
+      "provider": "IPA Malaysia MAC",
+      "event": "IPA Malaysia Member Advisory Committee Meeting",
+      "hours": 1.5,
       "verified": false
     },
     {
@@ -2180,6 +2348,55 @@
       "provider": "AIFC / Astana Finance Days",
       "event": "Astana Finance Days 2026, Astana (attendee) — AIFC corporate law, digital assets, compute as an asset class, and public-finance CBDC",
       "hours": 8,
+      "verified": false
+    },
+    {
+      "date": "2026-09-23",
+      "provider": "Advanced AI Society",
+      "event": "Launch of Proof-of-Control (Who's Watching the Machines?)",
+      "hours": 2,
+      "verified": false
+    },
+    {
+      "date": "2026-09-29",
+      "provider": "Online briefing",
+      "event": "AI Compliance Briefing: Human oversight in assessment & accreditation workflows",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-10-23",
+      "provider": "AIFC",
+      "event": "AIFC Community: New Financial Products in Action",
+      "hours": 3,
+      "verified": false
+    },
+    {
+      "date": "2026-10-28",
+      "provider": "IPA Technology Working Group",
+      "event": "IPA Technology Working Group inaugural meeting",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-11-04",
+      "provider": "IPA Malaysia MAC",
+      "event": "IPA Malaysia Member Advisory Committee Meeting",
+      "hours": 1,
+      "verified": false
+    },
+    {
+      "date": "2026-11-11",
+      "provider": "The Firm",
+      "event": "AI in Practice: What Worked, What's Next (incl. When AI Gets Tax Wrong)",
+      "hours": 6,
+      "verified": false
+    },
+    {
+      "date": "2026-11-17",
+      "provider": "IFAC",
+      "event": "World Congress of Accountants 2026, Seoul",
+      "hours": 18,
       "verified": false
     }
   ],
